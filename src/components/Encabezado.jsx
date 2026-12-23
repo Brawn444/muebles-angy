@@ -5,12 +5,18 @@ import { local } from "../data/local";
 
 export default function Encabezado() {
   const [abierto, setAbierto] = useState(false);
-  const [expandido, setExpandido] = useState(null);
+  const [expandidos, setExpandidos] = useState([]);
 
   const cerrar = () => {
     setAbierto(false);
-    setExpandido(null);
+    setExpandidos([]);
     document.activeElement.blur();
+  };
+
+  const alternar = (id) => {
+    setExpandidos((actual) =>
+      actual.includes(id) ? actual.filter((x) => x !== id) : [...actual, id]
+    );
   };
 
   return (
@@ -26,10 +32,10 @@ export default function Encabezado() {
         <nav className={abierto ? "menu abierto" : "menu"}>
           <ul>
             {categorias.map((c) => (
-              <li key={c.id} className={expandido === c.id ? "expandido" : ""}>
+              <li key={c.id} className={expandidos.includes(c.id) ? "expandido" : ""}>
                 <Link to={`/categoria/${c.id}`} onClick={cerrar}>{c.nombre}</Link>
-                <button className="ver" onClick={() => setExpandido(expandido === c.id ? null : c.id)}>
-                  {expandido === c.id ? "−" : "+"}
+                <button type="button" className="ver" onClick={() => alternar(c.id)}>
+                  {expandidos.includes(c.id) ? "−" : "+"}
                 </button>
                 <ul className="submenu">
                   {c.subcategorias.map((s) => (
