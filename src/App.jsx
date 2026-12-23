@@ -1,0 +1,21 @@
+import { BrowserRouter, Routes, Route } from "react-router";
+import Encabezado from "./components/Encabezado";
+import PiePagina from "./components/PiePagina";
+import Inicio from "./pages/Inicio";
+import Categoria from "./pages/Categoria";
+import Contacto from "./pages/Contacto";
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Encabezado />
+      <Routes>
+        <Route path="/" element={<Inicio />} />
+        <Route path="/categoria/:id" element={<Categoria />} />
+        <Route path="/contacto" element={<Contacto />} />
+        <Route path="*" element={<main><h2>Página no encontrada</h2></main>} />
+      </Routes>
+      <PiePagina />
+    </BrowserRouter>
+  );
+}

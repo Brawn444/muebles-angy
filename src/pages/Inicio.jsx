@@ -1,0 +1,24 @@
+import Banner from "../components/Banner";
+import TarjetaCategoria from "../components/TarjetaCategoria";
+import TarjetaProducto from "../components/TarjetaProducto";
+import { categorias, productos } from "../data/productos";
+
+export default function Inicio() {
+  return (
+    <main>
+      <Banner />
+      <h2>¿Qué estás buscando?</h2>
+      <div className="rejilla">
+        {categorias.map((c) => (
+          <TarjetaCategoria key={c.id} categoria={c} />
+        ))}
+      </div>
+      <h2>Destacados</h2>
+      <div className="rejilla">
+        {productos.filter((p) => p.destacado).map((p) => (
+          <TarjetaProducto key={p.id} producto={p} />
+        ))}
+      </div>
+    </main>
+  );
+}
