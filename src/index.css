@@ -3,55 +3,55 @@ body { font-family: system-ui, sans-serif; color: #222; background: #fff; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
 main { padding: 24px; }
-h2 { margin: 32px 0 16px; text-align: center; }
+h2 { margin: 32px 0 16px; text-align: center; color: #c2460a; }
 
-.aviso { background: #3b2f2a; color: #fff; text-align: center; padding: 8px; font-size: 14px; }
+.aviso { background: #c2460a; color: #fff; text-align: center; padding: 8px; font-size: 14px; }
 .barra { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 1px solid #eee; }
-.logo { font-size: 22px; font-weight: bold; }
-.boton-menu { display: none; padding: 8px 14px; }
-.menu > ul { display: flex; gap: 24px; }
-.menu li { position: relative; }
-.submenu { display: none; position: absolute; top: 100%; right: 0; min-width: 190px; background: #fff; border: 1px solid #eee; padding: 8px 0; z-index: 10; }
-.submenu a { display: block; padding: 8px 16px; }
-.menu li:hover .submenu, .menu li:focus-within .submenu { display: block; }
+.logo img { display: block; height: 64px; }
 
-.banner { background: #f3ece6; text-align: center; padding: 56px 16px; border-radius: 12px; }
+.banner { background: #fff1e9; text-align: center; padding: 56px 16px; border-radius: 12px; }
 .banner p { margin: 12px 0 24px; }
 .boton-whatsapp { display: inline-block; background: #128c4a; color: #fff; padding: 10px 18px; border-radius: 8px; }
 .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 280px)); justify-content: center; gap: 20px; }
-.tarjeta-categoria { background: #e8ded5; padding: 48px 16px; text-align: center; border-radius: 12px; font-weight: bold; }
+.tarjeta-categoria { background: #ffe3d3; padding: 48px 16px; text-align: center; border-radius: 12px; font-weight: bold; }
 .tarjeta-producto { border: 1px solid #eee; border-radius: 12px; padding: 16px; text-align: center; }
 .tarjeta-producto img, .sin-foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
 .sin-foto { background: #eee; display: flex; align-items: center; justify-content: center; color: #777; }
 .tarjeta-producto h3 { margin: 12px 0 4px; font-size: 16px; }
 .tarjeta-producto p { margin-bottom: 12px; }
 
-@media (max-width: 800px) {
-  .boton-menu { display: block; }
-  .menu { display: none; width: 100%; }
-  .menu.abierto { display: block; }
-  .menu > ul { flex-direction: column; gap: 12px; padding-top: 16px; }
-  .submenu { display: block; position: static; border: 0; font-size: 14px; color: #666; }
-}
 .filtros { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 24px; }
 .filtros a { border: 1px solid #ddd; border-radius: 20px; padding: 8px 16px; }
-.filtros a.activo { background: #3b2f2a; color: #fff; }
+.filtros a.activo { background: #c2460a; border-color: #c2460a; color: #fff; }
 .vacio { text-align: center; color: #777; }
-.logo img { display: block; height: 64px; }
-.aviso { background: #c2460a; }
-.banner { background: #fff1e9; }
-.tarjeta-categoria { background: #ffe3d3; }
-.filtros a.activo { background: #c2460a; border-color: #c2460a; }
-h2 { color: #c2460a; }
+
 .pie { background: #c2460a; color: #fff; text-align: center; padding: 32px 16px; margin-top: 40px; line-height: 1.8; }
 .redes { display: flex; justify-content: center; gap: 20px; margin-top: 12px; text-decoration: underline; }
 .contacto { text-align: center; line-height: 2; }
 .contacto .boton-whatsapp { margin-top: 16px; }
-.ver { display: none; }
 
+.submenu { display: none; }
+
+/* Solo computador */
+@media (min-width: 801px) {
+  .boton-menu, .ver { display: none; }
+  .menu > ul { display: flex; gap: 24px; }
+  .menu > ul > li { position: relative; }
+  .submenu { position: absolute; top: 100%; right: 0; min-width: 190px; background: #fff; border: 1px solid #eee; padding: 8px 0; z-index: 10; }
+  .submenu a { display: block; padding: 8px 16px; }
+  .menu > ul > li:hover > .submenu, .menu > ul > li:focus-within > .submenu { display: block; }
+}
+
+/* Solo celular */
 @media (max-width: 800px) {
-  .ver { display: block; position: absolute; right: 0; top: -8px; width: 40px; height: 40px; border: 0; background: none; font-size: 24px; color: #c2460a; }
-  .menu li:hover .submenu, .menu li:focus-within .submenu { display: none; }
-  .menu li.expandido .submenu { display: block; }
-  .menu > ul { gap: 24px; }
+  .boton-menu { padding: 8px 14px; }
+  .menu { display: none; width: 100%; }
+  .menu.abierto { display: block; }
+  .menu > ul { padding-top: 12px; }
+  .menu > ul > li { display: grid; grid-template-columns: 1fr 56px; align-items: center; }
+  .menu > ul > li > a { padding: 12px 0; }
+  .ver { height: 48px; border: 0; background: none; font-size: 24px; color: #c2460a; }
+  .menu > ul > li > .submenu { grid-column: 1 / -1; }
+  .menu > ul > li.expandido > .submenu { display: block; }
+  .submenu a { display: block; padding: 10px 16px; font-size: 14px; color: #666; }
 }
