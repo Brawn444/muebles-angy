@@ -183,3 +183,10 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
 @media (max-width: 800px) {
   .pasos { grid-template-columns: 1fr; }
 }
+
+/* Aparición suave al bajar por la página */
+.aparecer { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.aparecer.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .aparecer { opacity: 1; transform: none; transition: none; }
+}
