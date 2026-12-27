@@ -31,7 +31,7 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
 .aviso:hover .aviso-pista { animation-play-state: paused; }
 @keyframes desplazar { to { transform: translateX(-50%); } }
 .barra { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 1px solid var(--beige); }
-.logo img { display: block; height: 64px; }
+.logo img { display: block; height: 84px; }
 
 .banner { position: relative; max-width: 1400px; margin: 0 auto; background: var(--crema); border-radius: 12px; overflow: hidden; }
 .banner-fotos { position: relative; aspect-ratio: 21 / 9; }
@@ -156,4 +156,20 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
   .contacto { padding: 16px; }
   .contacto-tarjetas { grid-template-columns: 1fr; }
   .contacto-mapa { height: 300px; }
+}
+
+/* Logo en celular */
+@media (max-width: 800px) {
+  .logo img { height: 64px; }
+}
+
+/* Franja de beneficios */
+.beneficios { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1100px; margin: 24px auto 0; padding: 20px 24px; background: var(--crema); border: 1px solid var(--beige); border-radius: 12px; }
+.beneficios li { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.beneficios-icono { flex-shrink: 0; font-size: 28px; color: var(--naranja); }
+.beneficios h3 { font-size: 16px; font-weight: 600; }
+.beneficios p { font-size: 14px; color: var(--gris); }
+@media (max-width: 800px) {
+  .beneficios { grid-template-columns: 1fr; margin-top: 16px; }
+  .beneficios li { justify-content: flex-start; }
 }

@@ -1,4 +1,5 @@
 import Banner from "../components/Banner";
+import Beneficios from "../components/Beneficios";
 import TarjetaCategoria from "../components/TarjetaCategoria";
 import TarjetaProducto from "../components/TarjetaProducto";
 import { categorias, productos } from "../data/productos";
@@ -7,6 +8,7 @@ export default function Inicio() {
   return (
     <main>
       <Banner />
+      <Beneficios />
       <h2>¿Qué estás buscando?</h2>
       <div className="rejilla">
         {categorias.map((c) => (
