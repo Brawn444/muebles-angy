@@ -173,3 +173,13 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
   .beneficios { grid-template-columns: 1fr; margin-top: 16px; }
   .beneficios li { justify-content: flex-start; }
 }
+
+/* Cómo comprar */
+.pasos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1100px; margin: 0 auto; list-style: none; text-align: center; }
+.pasos li { padding: 24px 20px; border: 1px solid var(--beige); border-radius: 12px; }
+.paso-numero { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-bottom: 12px; border-radius: 50%; background: var(--naranja-oscuro); color: var(--blanco); font-weight: 600; }
+.pasos h3 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+.pasos p { font-size: 15px; color: var(--gris); }
+@media (max-width: 800px) {
+  .pasos { grid-template-columns: 1fr; }
+}

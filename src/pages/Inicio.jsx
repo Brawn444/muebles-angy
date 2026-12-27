@@ -1,5 +1,6 @@
 import Banner from "../components/Banner";
 import Beneficios from "../components/Beneficios";
+import ComoComprar from "../components/ComoComprar";
 import TarjetaCategoria from "../components/TarjetaCategoria";
 import TarjetaProducto from "../components/TarjetaProducto";
 import { categorias, productos } from "../data/productos";
@@ -21,6 +22,7 @@ export default function Inicio() {
           <TarjetaProducto key={p.id} producto={p} />
         ))}
       </div>
+      <ComoComprar />
     </main>
   );
 }
