@@ -3,15 +3,11 @@ import { Link } from "react-router";
 import { categorias } from "../data/productos";
 import { local } from "../data/local";
 
-const mensajes = [
-  "Escríbenos por WhatsApp para cotizar",
-  local.direccion,
-  ...local.horarios,
-];
-
 export default function Encabezado() {
   const [abierto, setAbierto] = useState(false);
   const [expandidos, setExpandidos] = useState([]);
+
+  const [oculto, setOculto] = useState(null);
 
   const cerrar = () => {
     setAbierto(false);
@@ -27,15 +23,7 @@ export default function Encabezado() {
 
   return (
     <header>
-      <div className="aviso">
-        <div className="aviso-pista">
-          {[0, 1].map((copia) => (
-            <div key={copia} className="aviso-grupo" aria-hidden={copia === 1}>
-              {mensajes.map((m) => <span key={m}>{m}</span>)}
-            </div>
-          ))}
-        </div>
-      </div>
+      <p className="aviso">Escríbenos por WhatsApp para cotizar</p>
       <div className="barra">
         <Link to="/" className="logo" onClick={cerrar}>
           <img src="/imagenes/logo.png" alt={local.nombre} />
@@ -46,15 +34,19 @@ export default function Encabezado() {
         <nav className={abierto ? "menu abierto" : "menu"}>
           <ul>
             {categorias.map((c) => (
-              <li key={c.id} className={expandidos.includes(c.id) ? "expandido" : ""}>
-                <Link to={`/categoria/${c.id}`} onClick={cerrar}>{c.nombre}</Link>
+              <li
+                key={c.id}
+                className={`${expandidos.includes(c.id) ? "expandido" : ""} ${oculto === c.id ? "oculto" : ""}`}
+                onMouseLeave={() => setOculto(null)}
+              >
+                <Link to={`/categoria/${c.id}`} onClick={() => { cerrar(); setOculto(c.id); }}>{c.nombre}</Link>
                 <button type="button" className="ver" onClick={() => alternar(c.id)}>
                   {expandidos.includes(c.id) ? "−" : "+"}
                 </button>
                 <ul className="submenu">
                   {c.subcategorias.map((s) => (
                     <li key={s.id}>
-                      <Link to={`/categoria/${c.id}?tipo=${s.id}`} onClick={cerrar}>{s.nombre}</Link>
+                      <Link to={`/categoria/${c.id}?tipo=${s.id}`} onClick={() => { cerrar(); setOculto(c.id); }}>{s.nombre}</Link>
                     </li>
                   ))}
                 </ul>
