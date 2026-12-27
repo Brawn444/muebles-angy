@@ -1,16 +1,16 @@
+import { Link } from "react-router";
 import BotonWhatsApp from "./BotonWhatsApp";
 
 export default function TarjetaProducto({ producto }) {
+  const enlace = `/producto/${producto.id}`;
   return (
     <article className="tarjeta-producto">
-      {producto.imagen ? (
-        <img src={producto.imagen} alt={producto.nombre} />
-      ) : (
-        <div className="sin-foto">Foto pendiente</div>
-      )}
-      <h3>{producto.nombre}</h3>
-      <p>${producto.precio.toLocaleString("es-CO")}</p>
-      <BotonWhatsApp mensaje={`Hola, me interesa: ${producto.nombre}`} />
+      <Link to={enlace}>
+        <img src={producto.fotos[0]} alt={producto.nombre} />
+        <h3>{producto.nombre}</h3>
+        <span className="ver-mas">Ver más fotos</span>
+      </Link>
+      <BotonWhatsApp texto="Cotizar" mensaje={`Hola, quiero cotizar: ${producto.nombre}`} />
     </article>
   );
 }

@@ -39,8 +39,17 @@ export const categorias = [
 ];
 
 export const productos = [
-  { id: 1, nombre: "Juego de sala de ejemplo", categoria: "salas", subcategoria: "juegos-sala", precio: 1800000, imagen: "", destacado: true },
-  { id: 2, nombre: "Juego de comedor de ejemplo", categoria: "comedores", subcategoria: "juegos-comedor", precio: 1200000, imagen: "", destacado: true },
-  { id: 3, nombre: "Cama de ejemplo", categoria: "alcobas", subcategoria: "camas", precio: 900000, imagen: "", destacado: true },
-  { id: 4, nombre: "Cuadro de ejemplo", categoria: "decoracion", subcategoria: "cuadros", precio: 120000, imagen: "", destacado: true },
+  {
+    id: 1,
+    nombre: "Cama con espaldar en arco",
+    categoria: "alcobas",
+    subcategoria: "camas",
+    destacado: true,
+    fotos: [
+      "/imagenes/cama-arco-1.jpg",
+      "/imagenes/cama-arco-4.jpg",
+      "/imagenes/cama-arco-2.jpg",
+      "/imagenes/cama-arco-3.jpg",
+    ],
+  },
 ];

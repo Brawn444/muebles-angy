@@ -5,6 +5,7 @@ import BotonFlotante from "./components/BotonFlotante";
 import Inicio from "./pages/Inicio";
 import Categoria from "./pages/Categoria";
 import Contacto from "./pages/Contacto";
+import Producto from "./pages/Producto";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Inicio />} />
         <Route path="/categoria/:id" element={<Categoria />} />
+        <Route path="/producto/:id" element={<Producto />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="*" element={<main><h2>Página no encontrada</h2></main>} />
       </Routes>

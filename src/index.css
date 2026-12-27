@@ -109,3 +109,19 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
 @media (max-width: 800px) {
   .rejilla:has(.tarjeta-categoria) { grid-template-columns: 1fr 1fr; gap: 14px; }
 }
+
+/* Productos y vista de detalle */
+.tarjeta-producto h3 { font-weight: 500; font-size: 18px; }
+.tarjeta-producto .ver-mas { display: block; margin-bottom: 12px; font-size: 14px; color: var(--gris); text-decoration: underline; }
+.detalle { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; max-width: 1100px; margin: 0 auto; }
+.detalle-foto { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.miniaturas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
+.miniaturas button { padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: none; cursor: pointer; }
+.miniaturas button.activa { border-color: var(--naranja); }
+.miniaturas img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.detalle-info h1 { font-size: 30px; font-weight: 600; margin-bottom: 12px; }
+.detalle-info p { margin-bottom: 20px; }
+.volver { display: block; margin-top: 24px; color: var(--gris); }
+@media (max-width: 800px) {
+  .detalle { grid-template-columns: 1fr; gap: 20px; padding: 16px; }
+}
