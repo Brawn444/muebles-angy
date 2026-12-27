@@ -48,7 +48,11 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
 .puntos button.activo { background: var(--naranja); }
 .boton-whatsapp { display: inline-block; background: #128c4a; color: #fff; padding: 10px 18px; border-radius: 8px; }
 .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 280px)); justify-content: center; gap: 20px; }
-.tarjeta-categoria { background: var(--beige); padding: 48px 16px; text-align: center; border-radius: 12px; font-weight: bold; }
+.tarjeta-categoria { text-align: center; font-weight: 500; font-size: 18px; }
+.categoria-foto { overflow: hidden; border-radius: 12px; background: var(--beige); margin-bottom: 10px; }
+.categoria-foto img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 0.4s; }
+.tarjeta-categoria:hover img { transform: scale(1.06); }
+.tarjeta-categoria:hover span { color: var(--naranja-oscuro); }
 .tarjeta-producto { border: 1px solid var(--beige); border-radius: 12px; padding: 16px; text-align: center; }
 .tarjeta-producto img, .sin-foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
 .sin-foto { background: var(--crema); display: flex; align-items: center; justify-content: center; color: var(--gris); }
@@ -99,4 +103,9 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
   .banner-fotos { aspect-ratio: 1 / 1; }
   .banner-texto { position: static; width: auto; transform: none; padding: 24px 16px 28px; text-align: center; }
   .flecha { display: none; }
+}
+
+/* Categorías en celular: dos por fila */
+@media (max-width: 800px) {
+  .rejilla:has(.tarjeta-categoria) { grid-template-columns: 1fr 1fr; gap: 14px; }
 }
