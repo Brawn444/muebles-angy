@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { categorias } from "../data/productos";
 import { local } from "../data/local";
+import MetodosPago from "./MetodosPago";
 
 export default function PiePagina() {
   const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(local.direccion)}`;
@@ -49,6 +50,7 @@ export default function PiePagina() {
           <p><a href={mapa} target="_blank" rel="noreferrer">Ver en Google Maps</a></p>
         </div>
       </div>
+      <MetodosPago />
       <p className="pie-final">© {new Date().getFullYear()} {local.nombre}</p>
     </footer>
   );

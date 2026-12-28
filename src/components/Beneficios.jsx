@@ -1,7 +1,7 @@
 import { FaShieldAlt, FaStore, FaWhatsapp } from "react-icons/fa";
 
 const beneficios = [
-  { Icono: FaShieldAlt, titulo: "5 años de garantía", texto: "Compra tus muebles con tranquilidad." },
+  { Icono: FaShieldAlt, titulo: "Hasta 5 años de garantía", texto: "Compra tus muebles con tranquilidad." },
   { Icono: FaWhatsapp, titulo: "Cotiza por WhatsApp", texto: "Escríbenos y te asesoramos." },
   { Icono: FaStore, titulo: "Tienda en Barranquilla", texto: "Ven a conocer los muebles." },
 ];

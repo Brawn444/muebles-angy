@@ -1,0 +1,15 @@
+[1mdiff --git a/src/pages/Inicio.jsx b/src/pages/Inicio.jsx[m
+[1mindex bc2a772..b07606e 100644[m
+[1m--- a/src/pages/Inicio.jsx[m
+[1m+++ b/src/pages/Inicio.jsx[m
+[36m@@ -33,9 +33,7 @@[m [mexport default function Inicio() {[m
+         </div>[m
+       </Aparecer>[m
+ [m
+[31m-      <Aparecer>[m
+[31m-        <MetodosPago />[m
+[31m-      </Aparecer>[m
+[32m+[m[41m      [m
+ [m
+       <Aparecer>[m
+         <ComoComprar />[m
