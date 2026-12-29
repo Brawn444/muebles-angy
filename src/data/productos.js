@@ -52,4 +52,12 @@ export const productos = [
       "/imagenes/cama-arco-3.jpg",
     ],
   },
+  {
+    id: 2,
+    nombre: "Juego de sala azul",
+    categoria: "salas",
+    subcategoria: "juegos-sala",
+    destacado: true,
+    fotos: ["/imagenes/sala-azul-1.jpg", "/imagenes/sala-azul-2.jpg"],
+  },
 ];
