@@ -92,4 +92,12 @@ export const productos = [
     destacado: true,
     fotos: ["/imagenes/sala-gris-1.jpeg", "/imagenes/sala-gris-2.jpeg"],
   },
+    {
+    id: 7,
+    nombre: "Comedor cuadrado de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: false,
+    fotos: ["/imagenes/comedor-cuadrado-1.jpeg", "/imagenes/comedor-cuadrado-2.jpeg"],
+  },
 ];
