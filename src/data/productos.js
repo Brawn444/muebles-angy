@@ -116,4 +116,12 @@ export const productos = [
     destacado: false,
     fotos: ["/imagenes/nochero-champana-1.jpeg", "/imagenes/nochero-champana-2.jpeg"],
   },
+    {
+    id: 10,
+    nombre: "Comedor de vidrio de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: false,
+    fotos: ["/imagenes/comedor-vidrio-1.jpeg", "/imagenes/comedor-vidrio-2.jpeg"],
+  },
 ];
