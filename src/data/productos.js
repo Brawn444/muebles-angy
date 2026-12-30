@@ -100,4 +100,20 @@ export const productos = [
     destacado: false,
     fotos: ["/imagenes/comedor-cuadrado-1.jpeg", "/imagenes/comedor-cuadrado-2.jpeg"],
   },
+    {
+    id: 8,
+    nombre: "Comedor ovalado de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: false,
+    fotos: ["/imagenes/comedor-ovalado-1.jpeg", "/imagenes/comedor-ovalado-2.jpeg"],
+  },
+    {
+    id: 9,
+    nombre: "Mesa de noche champaña",
+    categoria: "alcobas",
+    subcategoria: "nocheros",
+    destacado: false,
+    fotos: ["/imagenes/nochero-champana-1.jpeg", "/imagenes/nochero-champana-2.jpeg"],
+  },
 ];
