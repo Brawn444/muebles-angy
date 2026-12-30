@@ -84,4 +84,12 @@ export const productos = [
     destacado: false,
     fotos: ["/imagenes/somier-sencillo-1.jpeg", "/imagenes/somier-sencillo-2.jpeg"],
   },
+    {
+    id: 6,
+    nombre: "Juego de sala gris",
+    categoria: "salas",
+    subcategoria: "juegos-sala",
+    destacado: true,
+    fotos: ["/imagenes/sala-gris-1.jpeg", "/imagenes/sala-gris-2.jpeg"],
+  },
 ];
