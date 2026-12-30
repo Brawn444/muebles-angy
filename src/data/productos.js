@@ -68,4 +68,20 @@ export const productos = [
     destacado: true,
     fotos: ["/imagenes/comedor-champana-1.jpg", "/imagenes/comedor-champana-2.jpg"],
   },
+  {
+    id: 4,
+    nombre: "Comedor de madera de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: true,
+    fotos: ["/imagenes/comedor-madera-1.jpg", "/imagenes/comedor-madera-2.jpg"],
+  },
+  {
+    id: 5,
+    nombre: "Somier sencillo",
+    categoria: "alcobas",
+    subcategoria: "somier-espaldar",
+    destacado: false,
+    fotos: ["/imagenes/somier-sencillo-1.jpg", "/imagenes/somier-sencillo-2.jpg"],
+  },
 ];
