@@ -82,6 +82,6 @@ export const productos = [
     categoria: "alcobas",
     subcategoria: "somier-espaldar",
     destacado: false,
-    fotos: ["/imagenes/somier-sencillo-1.jpg", "/imagenes/somier-sencillo-2.jpg"],
+    fotos: ["/imagenes/somier-sencillo-1.jpeg", "/imagenes/somier-sencillo-2.jpeg"],
   },
 ];
