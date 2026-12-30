@@ -124,4 +124,20 @@ export const productos = [
     destacado: false,
     fotos: ["/imagenes/comedor-vidrio-1.jpeg", "/imagenes/comedor-vidrio-2.jpeg"],
   },
+    {
+    id: 11,
+    nombre: "Comedor blanco de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: false,
+    fotos: ["/imagenes/comedor-blanco-1.jpeg", "/imagenes/comedor-blanco-2.jpeg"],
+  },
+    {
+    id: 12,
+    nombre: "Sala en L beige antifluido con puff y mesa",
+    categoria: "salas",
+    subcategoria: "juegos-sala",
+    destacado: false,
+    fotos: ["/imagenes/sala-l-beige-1.jpeg", "/imagenes/sala-l-beige-2.jpeg"],
+  },
 ];
