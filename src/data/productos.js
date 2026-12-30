@@ -140,4 +140,20 @@ export const productos = [
     destacado: false,
     fotos: ["/imagenes/sala-l-beige-1.jpeg", "/imagenes/sala-l-beige-2.jpeg"],
   },
+  {
+    id: 13,
+    nombre: "Sala boston",
+    categoria: "salas",
+    subcategoria: "juegos-sala",
+    destacado: false,
+    fotos: ["/imagenes/sala-boston-1.jpeg", "/imagenes/sala-boston-2.jpeg"],
+  },
+  {
+    id: 14,
+    nombre: "Comedor blanco de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: false,
+    fotos: ["/imagenes/comedor-base-superior-1.jpeg", "/imagenes/comedor-base-superior-2.jpeg"],
+  },
 ];
