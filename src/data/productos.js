@@ -60,4 +60,12 @@ export const productos = [
     destacado: true,
     fotos: ["/imagenes/sala-azul-1.jpg", "/imagenes/sala-azul-2.jpg"],
   },
+  {
+    id: 3,
+    nombre: "Comedor de 4 puestos",
+    categoria: "comedores",
+    subcategoria: "juegos-comedor",
+    destacado: true,
+    fotos: ["/imagenes/comedor-champana-1.jpg", "/imagenes/comedor-champana-2.jpg"],
+  },
 ];
