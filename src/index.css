@@ -196,3 +196,43 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
 .pagos ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .pie .pagos li { display: flex; align-items: center; justify-content: center; width: 92px; height: 44px; padding: 6px 10px; background: var(--blanco); border-radius: 8px; color: var(--cafe); font-size: 13px; font-weight: 500; line-height: 1.2; }
 .pagos img { max-width: 100%; max-height: 100%; object-fit: contain; }
+/* Panel del submenú con foto (solo computador) */
+.vista-previa { display: none; }
+
+@media (min-width: 801px) {
+  .menu > ul > li > .submenu { left: 50%; right: auto; transform: translateX(-50%); width: 460px; min-height: 242px; padding: 16px 240px 16px 8px; border: 0; border-radius: 16px; box-shadow: 0 12px 32px rgba(43, 36, 33, 0.16); }
+  .vista-previa { display: block; position: absolute; top: 16px; right: 16px; width: 210px; }
+  .vista-previa img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; }
+}
+@media (min-width: 801px) {
+  .menu > ul > li > .submenu { min-height: 280px; }
+  .vista-previa span { display: block; margin-top: 8px; }
+}
+/* Ver todo, flechitas y fondo del menú */
+.ver-todo { display: none; }
+
+@media (min-width: 801px) {
+  .ver-todo { display: block; position: absolute; left: 8px; bottom: 16px; font-weight: 600; }
+  .menu .ver-todo a { color: var(--naranja-oscuro); }
+  .menu > ul { gap: 8px; }
+  .menu > ul > li > a { display: block; padding: 8px 12px; border-radius: 8px; }
+  .menu > ul > li:not(:last-child) > a::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-3px) rotate(45deg); transition: transform 0.2s; }
+  .menu > ul > li:not(:last-child):not(.oculto):hover > a { background: rgba(251, 99, 27, 0.1); color: var(--naranja-oscuro); }
+  .menu > ul > li:not(:last-child):not(.oculto):hover > a::after { transform: translateY(0) rotate(225deg); }
+}
+/* Bloque de promociones */
+.promos { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; margin: 48px 0; }
+.promo { position: relative; overflow: hidden; border-radius: 14px; min-height: 220px; color: var(--gris); text-decoration: none; }
+.promo-grande { grid-row: 1 / 3; }
+.promo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right bottom; transition: transform 0.4s; }
+.promo:hover img { transform: scale(1.04); }
+.promo div { position: relative; padding: 24px; max-width: 75%; }
+.promo h3 { margin: 0 0 12px; font-size: 22px; line-height: 1.2; color: #2b2421; }
+.promo-grande h3 { font-size: 32px; }
+.promo span { font-size: 14px; font-weight: 600; text-transform: uppercase; color: #2b2421; border-bottom: 2px solid #fb631b; }
+
+@media (max-width: 800px) {
+  .promos { grid-template-columns: 1fr; grid-template-rows: none; }
+  .promo-grande { grid-row: auto; min-height: 280px; }
+  .promo-grande h3 { font-size: 24px; }
+}

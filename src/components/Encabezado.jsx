@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { categorias } from "../data/productos";
+import { categorias, productos } from "../data/productos";
 import { local } from "../data/local";
 
 const mensajes = [
@@ -12,8 +12,12 @@ const mensajes = [
 export default function Encabezado() {
   const [abierto, setAbierto] = useState(false);
   const [expandidos, setExpandidos] = useState([]);
-
   const [oculto, setOculto] = useState(null);
+  const [vista, setVista] = useState(null);
+
+  // Primera foto del primer producto de esa opción (si hay)
+  const fotoDe = (categoria, tipo) =>
+    productos.find((p) => p.categoria === categoria && p.subcategoria === tipo)?.fotos[0];
 
   const cerrar = () => {
     setAbierto(false);
@@ -51,7 +55,7 @@ export default function Encabezado() {
               <li
                 key={c.id}
                 className={`${expandidos.includes(c.id) ? "expandido" : ""} ${oculto === c.id ? "oculto" : ""}`}
-                onMouseLeave={() => setOculto(null)}
+                onMouseLeave={() => { setOculto(null); setVista(null); }}
               >
                 <Link to={`/categoria/${c.id}`} onClick={() => { cerrar(); setOculto(c.id); }}>{c.nombre}</Link>
                 <button type="button" className="ver" onClick={() => alternar(c.id)}>
@@ -59,10 +63,17 @@ export default function Encabezado() {
                 </button>
                 <ul className="submenu">
                   {c.subcategorias.map((s) => (
-                    <li key={s.id}>
+                    <li key={s.id} onMouseEnter={() => setVista({ categoria: c.id, foto: fotoDe(c.id, s.id) })}>
                       <Link to={`/categoria/${c.id}?tipo=${s.id}`} onClick={() => { cerrar(); setOculto(c.id); }}>{s.nombre}</Link>
                     </li>
                   ))}
+                  <li className="ver-todo">
+                    <Link to={`/categoria/${c.id}`} onClick={() => { cerrar(); setOculto(c.id); }}>Ver todo {c.nombre} →</Link>
+                  </li>
+                  <li className="vista-previa" aria-hidden="true">
+                    <img src={(vista?.categoria === c.id && vista.foto) || `/imagenes/categoria-${c.id}.jpg`} alt="" />
+                    <span>{c.nombre}</span>
+                  </li>
                 </ul>
               </li>
             ))}

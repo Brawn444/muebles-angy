@@ -1,15 +1,18 @@
+jsx
 import Aparecer from "../components/Aparecer";
 import Banner from "../components/Banner";
 import Beneficios from "../components/Beneficios";
 import ComoComprar from "../components/ComoComprar";
 import TarjetaCategoria from "../components/TarjetaCategoria";
 import TarjetaProducto from "../components/TarjetaProducto";
+import Promos from "../components/Promos";
 import { categorias, productos } from "../data/productos";
 
 export default function Inicio() {
   return (
     <main>
       <Banner />
+
       <Aparecer>
         <Beneficios />
       </Aparecer>
@@ -26,10 +29,16 @@ export default function Inicio() {
       <Aparecer>
         <h2>Destacados</h2>
         <div className="rejilla">
-          {productos.filter((p) => p.destacado).map((p) => (
-            <TarjetaProducto key={p.id} producto={p} />
-          ))}
+          {productos
+            .filter((p) => p.destacado)
+            .map((p) => (
+              <TarjetaProducto key={p.id} producto={p} />
+            ))}
         </div>
+      </Aparecer>
+
+      <Aparecer>
+        <Promos />
       </Aparecer>
 
       <Aparecer>
