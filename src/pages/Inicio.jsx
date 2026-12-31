@@ -1,4 +1,3 @@
-jsx
 import Aparecer from "../components/Aparecer";
 import Banner from "../components/Banner";
 import Beneficios from "../components/Beneficios";
