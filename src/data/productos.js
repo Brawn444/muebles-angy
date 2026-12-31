@@ -73,7 +73,7 @@ export const productos = [
     nombre: "Comedor de madera de 4 puestos",
     categoria: "comedores",
     subcategoria: "juegos-comedor",
-    destacado: true,
+    destacado: false,
     fotos: ["/imagenes/comedor-madera-1.jpg", "/imagenes/comedor-madera-2.jpg"],
   },
   {
