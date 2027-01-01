@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import Aparecer from "../components/Aparecer";
 import Banner from "../components/Banner";
 import Beneficios from "../components/Beneficios";
@@ -34,6 +35,9 @@ export default function Inicio() {
               <TarjetaProducto key={p.id} producto={p} />
             ))}
         </div>
+        <Link className="boton-ver-todo" to="/productos" onClick={() => window.scrollTo(0, 0)}>
+          Ver todo
+        </Link>
       </Aparecer>
 
       <Aparecer>
