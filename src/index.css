@@ -247,3 +247,19 @@ h2 { margin: 32px 0 16px; text-align: center; color: var(--cafe); }
   .promo-grande { grid-row: auto; min-height: 280px; }
   .promo-grande h3 { font-size: 24px; }
 }
+/* Mismo ancho para todo el inicio */
+.beneficios, .rejilla, .promos, .pasos { max-width: 1400px; margin-left: auto; margin-right: auto; }
+.rejilla { grid-template-columns: repeat(4, 1fr); }
+.promos { grid-template-rows: 300px 300px; }
+
+@media (max-width: 1000px) {
+  .rejilla { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 800px) {
+  .promos { grid-template-rows: none; }
+}
+
+@media (max-width: 600px) {
+  .rejilla { grid-template-columns: 1fr; }
+}
